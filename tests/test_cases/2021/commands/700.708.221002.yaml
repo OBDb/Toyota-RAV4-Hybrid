@@ -1,0 +1,11 @@
+command_id: 700.708.221002
+test_cases:
+- expected_values:
+    RAV4HYBRID_12V_V_700: 12.87594
+  response: '708056210022934'
+- expected_values:
+    RAV4HYBRID_12V_V_700: 12.88083
+  response: '708056210022938'
+- expected_values:
+    RAV4HYBRID_12V_V_700: 12.89547
+  response: '708056210022944'

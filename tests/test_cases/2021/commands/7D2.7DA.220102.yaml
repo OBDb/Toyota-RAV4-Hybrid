@@ -1,0 +1,22 @@
+command_id: 7D2.7DA.220102
+test_cases:
+- expected_values:
+    RAV4HYBRID_KEY_CYCLE: 8766
+  response: |-
+    7DA100A620102223E00
+    7DA212A47E701000000
+- expected_values:
+    RAV4HYBRID_KEY_CYCLE: 8766
+  response: |-
+    7DA100A620102223E00
+    7DA212BEFCE01000000
+- expected_values:
+    RAV4HYBRID_KEY_CYCLE: 8766
+  response: |-
+    7DA100A620102223E00
+    7DA212D173B01000000
+- expected_values:
+    RAV4HYBRID_KEY_CYCLE: 8766
+  response: |-
+    7DA100A620102223E00
+    7DA212E102001000000
