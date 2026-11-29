@@ -7,6 +7,9 @@ test_cases:
     RAV4HYBRID_EXHAUST_VVT_ANGLE_B1: 7.15719
   response: 7080562108802DD
 - expected_values:
+    RAV4HYBRID_EXHAUST_VVT_ANGLE_B1: 7.27436
+  response: '7080562108802E9'
+- expected_values:
     RAV4HYBRID_EXHAUST_VVT_ANGLE_B1: 10.34034
   response: '708056210880423'
 - expected_values:

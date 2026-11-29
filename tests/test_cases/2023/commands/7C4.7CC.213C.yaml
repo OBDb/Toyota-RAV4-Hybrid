@@ -16,6 +16,9 @@ test_cases:
     RAV4HYBRID_BLOWER_MOTOR_SPEED_LEVEL: 8
   response: 7CC03613C08
 - expected_values:
+    RAV4HYBRID_BLOWER_MOTOR_SPEED_LEVEL: 12
+  response: 7CC03613C0C
+- expected_values:
     RAV4HYBRID_BLOWER_MOTOR_SPEED_LEVEL: 14
   response: 7CC03613C0E
 - expected_values:
