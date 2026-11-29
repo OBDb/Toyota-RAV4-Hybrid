@@ -1,0 +1,14 @@
+command_id: 7C4.7CC.2126
+test_cases:
+- expected_values:
+    RAV4HYBRID_ECT: 47.15
+  response: 7CC03612683
+- expected_values:
+    RAV4HYBRID_ECT: 48.9
+  response: 7CC03612688
+- expected_values:
+    RAV4HYBRID_ECT: 50.65
+  response: 7CC0361268D
+- expected_values:
+    RAV4HYBRID_ECT: 53.1
+  response: 7CC03612694

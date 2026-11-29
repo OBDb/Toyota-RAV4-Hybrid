@@ -1,0 +1,14 @@
+command_id: 700.708.221F3C
+test_cases:
+- expected_values:
+    RAV4HYBRID_CAT_T_11: 378.5
+  response: 70805621F3C1059
+- expected_values:
+    RAV4HYBRID_CAT_T_11: 386.2
+  response: 70805621F3C10A6
+- expected_values:
+    RAV4HYBRID_CAT_T_11: 426
+  response: 70805621F3C1234
+- expected_values:
+    RAV4HYBRID_CAT_T_11: 456.5
+  response: 70805621F3C1365

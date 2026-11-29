@@ -1,0 +1,18 @@
+command_id: 700.708.221043
+test_cases:
+- expected_values:
+    RAV4HYBRID_EWP_RPM: 2550
+    RAV4HYBRID_EWP_TARGET_VSS: 2575
+  response: '708056210436766'
+- expected_values:
+    RAV4HYBRID_EWP_RPM: 2650
+    RAV4HYBRID_EWP_TARGET_VSS: 2650
+  response: 708056210436A6A
+- expected_values:
+    RAV4HYBRID_EWP_RPM: 2675
+    RAV4HYBRID_EWP_TARGET_VSS: 2700
+  response: 708056210436C6B
+- expected_values:
+    RAV4HYBRID_EWP_RPM: 2850
+    RAV4HYBRID_EWP_TARGET_VSS: 2850
+  response: '708056210437272'

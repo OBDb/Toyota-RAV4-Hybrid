@@ -1,0 +1,11 @@
+command_id: 700.708.221087
+test_cases:
+- expected_values:
+    RAV4HYBRID_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 0.20505
+  response: '708056210870015'
+- expected_values:
+    RAV4HYBRID_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 0.56633
+  response: 70805621087003A
+- expected_values:
+    RAV4HYBRID_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 0.77138
+  response: 70805621087004F

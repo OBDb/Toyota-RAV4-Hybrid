@@ -1,0 +1,11 @@
+command_id: 700.708.222827
+test_cases:
+- expected_values:
+    RAV4HYBRID_ELECTRIC_WATER_PUMP: 2520
+  response: 708046228273F
+- expected_values:
+    RAV4HYBRID_ELECTRIC_WATER_PUMP: 2640
+  response: '7080462282742'
+- expected_values:
+    RAV4HYBRID_ELECTRIC_WATER_PUMP: 2840
+  response: '7080462282747'

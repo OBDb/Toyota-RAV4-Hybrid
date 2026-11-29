@@ -1,0 +1,18 @@
+command_id: 700.708.221041
+test_cases:
+- expected_values:
+    RAV4HYBRID_ECT_IGN: 28.75
+    RAV4HYBRID_ECT_INIT: 47.5
+  response: 708056210416E8C
+- expected_values:
+    RAV4HYBRID_ECT_IGN: 28.75
+    RAV4HYBRID_ECT_INIT: 48.125
+  response: 708056210416E8D
+- expected_values:
+    RAV4HYBRID_ECT_IGN: 28.75
+    RAV4HYBRID_ECT_INIT: 51.25
+  response: '708056210416E92'
+- expected_values:
+    RAV4HYBRID_ECT_IGN: 28.75
+    RAV4HYBRID_ECT_INIT: 53.125
+  response: '708056210416E95'

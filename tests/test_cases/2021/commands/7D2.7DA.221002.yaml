@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.221002
+test_cases:
+- expected_values:
+    RAV4HYBRID_AUX_BAT_V: 12.688
+  response: 7DA0562100228A0
+- expected_values:
+    RAV4HYBRID_AUX_BAT_V: 12.70752
+  response: 7DA0562100228B0
