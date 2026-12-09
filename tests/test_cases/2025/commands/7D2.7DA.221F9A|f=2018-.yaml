@@ -1,6 +1,12 @@
 command_id: 7D2.7DA.221F9A|f=2018-
 test_cases:
 - expected_values:
+    RAV4HYBRID_HVBAT_C: 113
+    RAV4HYBRID_HVBAT_V: 242
+  response: |-
+    7DA1009621F9A0E003C
+    7DA2180046A00000000
+- expected_values:
     RAV4HYBRID_HVBAT_C: 2.6
     RAV4HYBRID_HVBAT_V: 243
   response: |-
@@ -13,23 +19,23 @@ test_cases:
     7DA1009621F9A0E003D
     7DA2180031000000000
 - expected_values:
+    RAV4HYBRID_HVBAT_C: 7.9
+    RAV4HYBRID_HVBAT_V: 247
+  response: |-
+    7DA1009621F9A0E003D
+    7DA21C0004F00000000
+- expected_values:
+    RAV4HYBRID_HVBAT_C: -30.8
+    RAV4HYBRID_HVBAT_V: 251
+  response: |-
+    7DA1009621F9A0E003E
+    7DA21C0FECC00000000
+- expected_values:
     RAV4HYBRID_HVBAT_C: 1.2
     RAV4HYBRID_HVBAT_V: 252
   response: |-
     7DA1009621F9A0E003F
     7DA2100000C00000000
-- expected_values:
-    RAV4HYBRID_HVBAT_C: -20
-    RAV4HYBRID_HVBAT_V: 254
-  response: |-
-    7DA1009621F9A0E003F
-    7DA2180FF3800000000
-- expected_values:
-    RAV4HYBRID_HVBAT_C: 79.9
-    RAV4HYBRID_HVBAT_V: 255
-  response: |-
-    7DA1009621F9A0E003F
-    7DA21C0031F00000000
 - expected_values:
     RAV4HYBRID_HVBAT_C: -1.2
     RAV4HYBRID_HVBAT_V: 265

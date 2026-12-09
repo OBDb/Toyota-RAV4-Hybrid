@@ -1,0 +1,8 @@
+command_id: 747.74F.22180B
+test_cases:
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_IAT_1: 64.56663
+  response: 74F0562180B4482
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_IAT_1: 72.13532
+  response: 74F0562180B48BD
