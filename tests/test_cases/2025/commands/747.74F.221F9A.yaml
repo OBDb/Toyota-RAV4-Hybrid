@@ -1,0 +1,12 @@
+command_id: 747.74F.221F9A
+test_cases:
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_CURRENT: 6551.9
+  response: |-
+    74F1009621F9A06003E
+    74F2180FFEF00000000
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_CURRENT: 6480.3
+  response: |-
+    74F1009621F9A060045
+    74F2100FD2300000000
