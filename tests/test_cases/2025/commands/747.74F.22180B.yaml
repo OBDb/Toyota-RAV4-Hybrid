@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     RAV4HYBRID_HYBRID_BAT_IAT_1: 72.13532
   response: 74F0562180B48BD
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_IAT_1: 77.73321
+  response: 74F0562180B4BDE
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_IAT_1: 82.20594
+  response: 74F0562180B4E5E
