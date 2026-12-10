@@ -4,6 +4,9 @@ test_cases:
     RAV4HYBRID_AC_POWER_CONS_747: -12500
   response: 74F0462106E00
 - expected_values:
+    RAV4HYBRID_AC_POWER_CONS_747: -12499.9995
+  response: 74F0462106E01
+- expected_values:
     RAV4HYBRID_AC_POWER_CONS_747: -12499.999
   response: 74F0462106E02
 - expected_values:
