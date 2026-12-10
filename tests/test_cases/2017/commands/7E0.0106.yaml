@@ -270,5 +270,5 @@ test_cases:
     7E80441210000
     7E804413120C6
 - expected_values:
-    SHRTFT1: 5.46875
-  response: '7E803410687'
+    SHRTFT1: 7.03125
+  response: '7E803410689'
