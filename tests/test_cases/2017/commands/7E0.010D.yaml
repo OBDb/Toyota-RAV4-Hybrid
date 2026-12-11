@@ -13,6 +13,9 @@ test_cases:
     VSS: 16
   response: 7E803410D10
 - expected_values:
+    VSS: 41
+  response: 7E803410D29
+- expected_values:
     VSS: 47
   response: 7E803410D2F
 - expected_values:
