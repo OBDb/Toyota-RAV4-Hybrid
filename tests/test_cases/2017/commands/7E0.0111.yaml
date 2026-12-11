@@ -69,5 +69,5 @@ test_cases:
     7E80441210000
     7E80441312988
 - expected_values:
-    TP: 34.5098
-  response: '7E803411158'
+    TP: 39.21569
+  response: '7E803411164'
