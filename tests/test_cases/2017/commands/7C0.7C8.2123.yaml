@@ -1,8 +1,8 @@
 command_id: 7C0.7C8.2123
 test_cases:
 - expected_values:
-    RAV4HYBRID_COOLANT_T: 50
-  response: 7C803612364
+    RAV4HYBRID_COOLANT_T: 40
+  response: 7C803612350
 - expected_values:
     RAV4HYBRID_COOLANT_T: 84.5
   response: 7C8036123A9
