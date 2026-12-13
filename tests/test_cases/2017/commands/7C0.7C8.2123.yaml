@@ -4,5 +4,5 @@ test_cases:
     RAV4HYBRID_COOLANT_T: 32.5
   response: 7C803612341
 - expected_values:
-    RAV4HYBRID_COOLANT_T: 85
-  response: 7C8036123AA
+    RAV4HYBRID_COOLANT_T: 85.5
+  response: 7C8036123AB
