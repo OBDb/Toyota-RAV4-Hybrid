@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     RAV4HYBRID_BAT_V: 14.8
   response: 7C803611394
+- expected_values:
+    RAV4HYBRID_BAT_V: 14.9
+  response: 7C803611395
