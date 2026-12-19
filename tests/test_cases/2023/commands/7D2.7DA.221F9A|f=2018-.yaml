@@ -7,6 +7,12 @@ test_cases:
     7DA1009621F9A0E003B
     7DA2140007300000000
 - expected_values:
+    RAV4HYBRID_HVBAT_C: 63.1
+    RAV4HYBRID_HVBAT_V: 239
+  response: |-
+    7DA1009621F9A0E003B
+    7DA21C0027700000000
+- expected_values:
     RAV4HYBRID_HVBAT_C: 3.2
     RAV4HYBRID_HVBAT_V: 240
   response: |-
