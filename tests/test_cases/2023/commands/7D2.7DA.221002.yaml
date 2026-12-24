@@ -10,5 +10,5 @@ test_cases:
     RAV4HYBRID_AUX_BAT_V: 12.80512
   response: 7DA056210022900
 - expected_values:
-    RAV4HYBRID_AUX_BAT_V: 14.4204
-  response: 7DA056210022E2C
+    RAV4HYBRID_AUX_BAT_V: 14.38624
+  response: 7DA056210022E10
