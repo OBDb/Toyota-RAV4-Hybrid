@@ -1,6 +1,10 @@
 command_id: 700.708.221041
 test_cases:
 - expected_values:
+    RAV4HYBRID_ECT_IGN: 16.25
+    RAV4HYBRID_ECT_INIT: 38.125
+  response: 708056210415A7D
+- expected_values:
     RAV4HYBRID_ECT_IGN: 20
     RAV4HYBRID_ECT_INIT: 20
   response: '708056210416060'

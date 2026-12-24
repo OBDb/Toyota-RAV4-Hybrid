@@ -1,6 +1,9 @@
 command_id: 700.708.22108F
 test_cases:
 - expected_values:
+    RAV4HYBRID_EXHAUST_VVT_OVER_ADV_LEARN_B1: 91.47458
+  response: 7080562108F2497
+- expected_values:
     RAV4HYBRID_EXHAUST_VVT_OVER_ADV_LEARN_B1: 92.56833
   response: 7080562108F2507
 - expected_values:

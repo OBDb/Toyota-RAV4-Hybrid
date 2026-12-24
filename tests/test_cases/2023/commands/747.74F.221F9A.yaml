@@ -16,11 +16,6 @@ test_cases:
     74F1009621F9A06003E
     74F21C0004C00000000
 - expected_values:
-    RAV4HYBRID_HYBRID_BAT_CURRENT: 1.7
-  response: |-
-    74F1009621F9A06003F
-    74F21C0001100000000
-- expected_values:
     RAV4HYBRID_HYBRID_BAT_CURRENT: 4.7
   response: |-
     74F1009621F9A060040
@@ -35,6 +30,11 @@ test_cases:
   response: |-
     74F1009621F9A060041
     74F2100FFF100000000
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_CURRENT: 0.9
+  response: |-
+    74F1009621F9A060042
+    74F2180000900000000
 - expected_values:
     RAV4HYBRID_HYBRID_BAT_CURRENT: 6513.2
   response: |-
