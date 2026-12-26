@@ -1,0 +1,9 @@
+# Synthetic RAV4 Hybrid decoding examples.
+command_id: 7C0.7C8.221082|f=2019-2025
+test_cases:
+- expected_values:
+    RAV4HYBRID_FUEL_1082: 6.6
+  response: '7C80562108209C4'
+- expected_values:
+    RAV4HYBRID_FUEL_1082: 13.2
+  response: '7C8056210821388'

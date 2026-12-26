@@ -1,0 +1,9 @@
+# Synthetic RAV4 Hybrid decoding examples.
+command_id: 7D2.7DA.221093|f=2019-2025
+test_cases:
+- expected_values:
+    RAV4HYBRID_INV_COOL_T_1093: 0
+  response: '7DA0462109328'
+- expected_values:
+    RAV4HYBRID_INV_COOL_T_1093: 88
+  response: '7DA0462109380'

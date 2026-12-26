@@ -1,0 +1,9 @@
+# Synthetic RAV4 Hybrid decoding examples.
+command_id: 7D2.7DA.225002|f=2019-2025
+test_cases:
+- expected_values:
+    RAV4HYBRID_BAT_FAN_1_5002: 20
+  response: '7DA056250026028'
+- expected_values:
+    RAV4HYBRID_BAT_FAN_1_5002: 64.5
+  response: '7DA056250020081'

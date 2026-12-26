@@ -1,0 +1,11 @@
+# Synthetic RAV4 Hybrid decoding examples.
+command_id: 7E2.7EA.2186|f=2016-2018
+test_cases:
+- expected_values:
+    RAV4HYBRID_MOTOR_T_1_86: 33
+    RAV4HYBRID_MG2_RPM_86: 1234
+  response: '7EA07618649272584D2'
+- expected_values:
+    RAV4HYBRID_MOTOR_T_1_86: -6
+    RAV4HYBRID_MG2_RPM_86: -1234
+  response: '7EA076186221E297B2E'

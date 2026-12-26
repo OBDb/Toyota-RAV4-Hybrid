@@ -1,0 +1,9 @@
+# Synthetic RAV4 Hybrid decoding examples.
+command_id: 7D2.7DA.221004|f=2019-2025
+test_cases:
+- expected_values:
+    RAV4HYBRID_OIL_T_1004: 56
+  response: '7DA06621004455260'
+- expected_values:
+    RAV4HYBRID_OIL_T_1004: -9
+  response: '7DA0662100437391F'

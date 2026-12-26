@@ -1,0 +1,11 @@
+# Synthetic RAV4 Hybrid decoding examples.
+command_id: 7E2.7EA.214B|f=2016-2018
+test_cases:
+- expected_values:
+    RAV4HYBRID_FAN_1_4B: 10
+    RAV4HYBRID_FAN_2_4B: 48
+  response: '7EA04614B1460'
+- expected_values:
+    RAV4HYBRID_FAN_1_4B: 64.5
+    RAV4HYBRID_FAN_2_4B: 0
+  response: '7EA04614B8100'

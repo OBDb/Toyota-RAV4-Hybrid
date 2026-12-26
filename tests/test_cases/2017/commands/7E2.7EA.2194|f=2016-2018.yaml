@@ -1,0 +1,9 @@
+# Synthetic RAV4 Hybrid decoding examples.
+command_id: 7E2.7EA.2194|f=2016-2018
+test_cases:
+- expected_values:
+    RAV4HYBRID_MG1_T_94: -15
+  response: '7EA03619419'
+- expected_values:
+    RAV4HYBRID_MG1_T_94: 88
+  response: '7EA03619480'
