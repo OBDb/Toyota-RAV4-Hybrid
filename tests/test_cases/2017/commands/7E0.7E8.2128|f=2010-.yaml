@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     RAV4HYBRID_ODO_7E0: 234101
   response: '7E8056128039275'
+- expected_values:
+    RAV4HYBRID_ODO_7E0: 234636
+  response: 7E805612803948C

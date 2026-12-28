@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.2120|fc=1,f=2016-2018
+test_cases:
+- expected_values:
+    RAV4HYBRID_AAT_XA40: -33
+  response: 7EA0661200DE07C07
