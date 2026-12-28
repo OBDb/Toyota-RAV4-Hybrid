@@ -912,7 +912,7 @@
   "signals": [
     {"id": "RAV4HYBRID_REVERSE_BEEP", "path": "Seatbelts", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "onoff" }, "name": "Reverse beep"}
   ]},
-{ "hdr": "7C0", "rax": "7C8", "dbg": true, "cmd": {"21": "E0"}, "freq": 1, "filter": { "from": 2016, "to": 2018 },
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "E0"}, "freq": 1, "filter": { "from": 2016, "to": 2018 }, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "RAV4HYBRID_FUEL_VOL_XA40", "path": "Fuel", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "liters" }, "name": "Fuel remaining", "suggestedMetric": "fuelTankLevel"}
   ]},
@@ -1640,7 +1640,7 @@
     {"id": "RAV4HYBRID_B",                  "path": "Engine",   "fmt": {"bix": 152, "len": 16, "max": 65.53,                        "div": 1000,             "unit": "volts"             }, "name": "+B"},
     {"id": "RAV4HYBRID_ST_CHG_ALL_BAT",     "path": "Battery",  "fmt": {"bix": 168, "len": 8,  "max": 100,               "mul": 20, "div": 51,               "unit": "percent"           }, "name": "State of charge, all bat"}
   ]},
-{ "hdr": "7E2", "rax": "7EA", "fcm1": true, "dbg": true, "cmd": {"21": "20"}, "freq": 1, "filter": { "from": 2016, "to": 2018 },
+{ "hdr": "7E2", "rax": "7EA", "fcm1": true, "cmd": {"21": "20"}, "freq": 1, "filter": { "from": 2016, "to": 2018 }, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "RAV4HYBRID_AAT_XA40", "path": "Battery", "fmt": {"bix": 24,  "len": 8, "max": 215, "min": -40,                         "add": -40, "unit": "celsius" }, "name": "Ambient temperature"},
     {"id": "RAV4HYBRID_SOC_XA40", "path": "Battery", "fmt": {"bix": 168, "len": 8, "max": 100,             "mul": 100, "div": 255,             "unit": "percent" }, "name": "Hybrid battery state of charge", "suggestedMetric": "stateOfCharge"}
