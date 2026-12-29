@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.221093|f=2019-2025
+test_cases:
+- expected_values:
+    RAV4HYBRID_MOTOR_INVRT_COOLANT_T: 88
+  response: 7DA056210938000
+- expected_values:
+    RAV4HYBRID_MOTOR_INVRT_COOLANT_T: 100
+  response: 7DA056210938CB0
