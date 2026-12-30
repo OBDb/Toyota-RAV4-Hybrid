@@ -7,6 +7,9 @@ test_cases:
     RAV4HYBRID_MOTOR_INVRT_COOLANT_T: 85
   response: 7DA056210937DCD
 - expected_values:
+    RAV4HYBRID_MOTOR_INVRT_COOLANT_T: 87
+  response: 7DA056210937FC1
+- expected_values:
     RAV4HYBRID_MOTOR_INVRT_COOLANT_T: 88
   response: 7DA056210938000
 - expected_values:
@@ -15,6 +18,9 @@ test_cases:
 - expected_values:
     RAV4HYBRID_MOTOR_INVRT_COOLANT_T: 89
   response: 7DA056210938176
+- expected_values:
+    RAV4HYBRID_MOTOR_INVRT_COOLANT_T: 90
+  response: 7DA0562109382ED
 - expected_values:
     RAV4HYBRID_MOTOR_INVRT_COOLANT_T: 100
   response: 7DA056210938CB0
