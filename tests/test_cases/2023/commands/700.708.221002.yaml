@@ -7,8 +7,8 @@ test_cases:
     RAV4HYBRID_12V_V_700: 12.18747
   response: '708056210022700'
 - expected_values:
-    RAV4HYBRID_12V_V_700: 14.37008
-  response: 708056210022DFC
+    RAV4HYBRID_12V_V_700: 12.80758
+  response: 7080562100228FC
 - expected_values:
     RAV4HYBRID_12V_V_700: 15.03902
   response: '708056210023020'
