@@ -1062,7 +1062,7 @@
   "signals": [
     {"id": "RAV4HYBRID_12V_BAT_V_BEFORE_SMR", "path": "Battery", "fmt": { "len": 8, "max": 11.56, "mul": 61, "div": 50000, "add": 11.25, "unit": "volts" }, "name": "12V battery voltage before system main relay"}
   ]},
-{ "hdr": "7D2", "rax": "7DA", "cmd": {"22": "1093"}, "freq": 5, "filter": { "from": 2019, "to": 2025 }, "dbgfilter": { "to": 2020, "from": 2025 },
+{ "hdr": "7D2", "rax": "7DA", "cmd": {"22": "1093"}, "freq": 5, "filter": { "from": 2019, "to": 2025 }, "dbgfilter": { "to": 2020 },
   "signals": [
     {"id": "RAV4HYBRID_MOTOR_INVRT_COOLANT_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Motor inverter coolant temperature"}
   ]},
