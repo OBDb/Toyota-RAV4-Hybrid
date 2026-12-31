@@ -1,0 +1,32 @@
+command_id: 747.74F.221825
+test_cases:
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_HEATER_T_2: 55.4
+  response: 74F066218253F9B99
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_HEATER_T_2: 55.4
+  response: 74F066218253F9BB9
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_HEATER_T_2: 55.4
+  response: 74F066218253F9BD9
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_HEATER_T_2: 55.4
+  response: 74F066218253F9BE9
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_HEATER_T_2: 55.4
+  response: 74F066218253F9BF9
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_HEATER_T_2: 55.4
+  response: 74F066218253F9C09
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_HEATER_T_2: 55.4
+  response: 74F066218253F9C29
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_HEATER_T_2: 55.4
+  response: 74F066218253F9C49
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_HEATER_T_2: 55.4
+  response: 74F066218253F9C69
+- expected_values:
+    RAV4HYBRID_HYBRID_BAT_HEATER_T_2: 55.4
+  response: 74F066218253F9C89
