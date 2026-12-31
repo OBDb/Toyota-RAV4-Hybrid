@@ -507,11 +507,11 @@
     {"id": "RAV4HYBRID_HYBRID_BAT_BLOCK_4_V", "path": "Battery", "fmt": {"bix": 48, "len": 16, "max": 4.99, "mul": 5, "div": 65536, "unit": "fahrenheit" }, "name": "Hybrid battery block 4 average voltage"},
     {"id": "RAV4HYBRID_HYBRID_BAT_BLOCK_5_V", "path": "Battery", "fmt": {"bix": 64, "len": 16, "max": 4.99, "mul": 5, "div": 65536, "unit": "fahrenheit" }, "name": "Hybrid battery block 5 average voltage"}
   ]},
-{ "hdr": "747", "rax": "74F", "cmd": {"22": "1824"}, "freq": 5, "dbgfilter": { "to": 2021, "from": 2023 },
+{ "hdr": "747", "rax": "74F", "cmd": {"22": "1824"}, "freq": 5, "dbgfilter": { "to": 2021, "from": 2024 },
   "signals": [
     {"id": "RAV4HYBRID_BAT_HEATER_T", "path": "Battery", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Battery heater temperature"}
   ]},
-{ "hdr": "747", "rax": "74F", "dbg": true, "cmd": {"22": "1825"}, "freq": 5,
+{ "hdr": "747", "rax": "74F", "cmd": {"22": "1825"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "RAV4HYBRID_HYBRID_BAT_HEATER_T_2", "path": "Battery", "fmt": { "len": 8, "max": 401, "min": -58, "mul": 9, "div": 5, "add": -58, "unit": "fahrenheit" }, "name": "Hybrid battery heater temperature 2"}
   ]},
